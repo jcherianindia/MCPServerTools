@@ -1,0 +1,26 @@
+using ModelContextProtocol.Server;
+using System.ComponentModel;
+using System.Text.Json;
+using System.Globalization;
+
+namespace EchoToolServer
+{
+[McpServerToolType]
+ public static class  EchoTool 
+ {
+    [McpServerTool, description("Echoes the input message back to the caller.")]
+     public static string Echo(string message)
+     {
+         return String.Format("Hello from C#: {0}", message);
+     }
+
+
+      [McpServerTool,description("Echoes the input message reverse to the caller.")]
+     public static string ReverseEcho(string message)
+     {
+         return String.Format("Hello from C#: {0}", new string(message.Reverse().ToArray()));
+     }
+ }
+
+
+}
