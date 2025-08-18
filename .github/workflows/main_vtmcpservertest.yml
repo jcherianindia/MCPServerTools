@@ -52,4 +52,4 @@ jobs:
           app-name: 'VTMcpServerTest'
           slot-name: 'Production'
           package: .
-          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_C08BAE1102E64D3FA6076FF67EDFC54C }}
+          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_656E5FEF14B142D891C49FC04C07C747 }}
